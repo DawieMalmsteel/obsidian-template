@@ -1,0 +1,225 @@
+{
+  "main": {
+    "id": "f71a2401fa372ed2",
+    "type": "split",
+    "children": [
+      {
+        "id": "137797e3538a8f61",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "756920bf225f7e46",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "categories/inbox.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "inbox"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "cafdacace0a23de8",
+    "type": "split",
+    "children": [
+      {
+        "id": "f6d55a71836b065a",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "19f9c265fe8e3655",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "36650aba0e542547",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "4bb3c51f7216324f",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "414554b7e3c9767a",
+    "type": "split",
+    "children": [
+      {
+        "id": "a15465c0f3a62e07",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "0fa526d099e5c36b",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "45da037f8f7bbbdd",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "83e5ac997454db07",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "f2414139396296c7",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "5ddc36fbd11a6fd0",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "756920bf225f7e46",
+  "lastOpenFiles": [
+    "categories/projects.md",
+    "categories/books.md",
+    "Tags/index.md",
+    "categories/inbox.md",
+    "ad.md~",
+    "Tags/reference.md",
+    "Status/index.md",
+    "kepano-obsidian/Notes/Evergreen notes turn ideas into objects that you can manipulate.md",
+    "Tags/project.md",
+    "Tags/personal.md",
+    "Tags/learning.md",
+    "Status/dropped.md",
+    "Status/archived.md",
+    "Status/done.md",
+    "Status/blocked.md",
+    "Status/paused.md",
+    "Status/active.md",
+    "Status/planned.md",
+    "Status/inbox.md",
+    "categories/research.md",
+    "kepano-obsidian/Templates/Bases/Trips.base",
+    "kepano-obsidian/Templates/Bases/Templates.base",
+    "kepano-obsidian/Templates/Bases/Shows.base",
+    "kepano-obsidian/Templates/Bases/Related.base",
+    "kepano-obsidian/Templates/Bases/Recipes.base",
+    "kepano-obsidian/Templates/Bases/Ratings.base",
+    "kepano-obsidian/Templates/Bases/Projects.base",
+    "kepano-obsidian/Templates/Bases/Products.base",
+    "kepano-obsidian/Templates/Bases/Posts.base",
+    "kepano-obsidian/Templates/Video Game Template.md",
+    "kepano-obsidian/Templates/Video Game Genre Template.md",
+    "kepano-obsidian/Templates/Trip Template.md",
+    "kepano-obsidian/Templates/Stock Trade Template.md",
+    "kepano-obsidian/Templates/Show Template.md",
+    "kepano-obsidian/Templates/Show Episode Template.md",
+    "kepano-obsidian/Templates/Restaurant Template.md",
+    "kepano-obsidian/Attachments/out-of-control.jpg",
+    "attachments/ảnh xấu vcl.png",
+    "attachments/Pasted image 20260717170840.png"
+  ]
+}
